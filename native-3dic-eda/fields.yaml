@@ -1,0 +1,129 @@
+fields:
+  # 基本信息维度
+  - name: tool_name
+    description: 工具完整名称
+    detail_level: 极简
+    category: basic_info
+
+  - name: vendor
+    description: 开发厂商/公司
+    detail_level: 极简
+    category: basic_info
+
+  - name: release_year
+    description: 首次发布年份
+    detail_level: 极简
+    category: basic_info
+
+  - name: latest_version
+    description: 最新版本号
+    detail_level: 简要
+    category: basic_info
+
+  - name: license_model
+    description: 授权模式(永久/订阅/云)
+    detail_level: 简要
+    category: basic_info
+
+  # 技术特性维度
+  - name: integration_type
+    description: 支持的集成类型(2.5D/3D/Chiplet)
+    detail_level: 极简
+    category: technical
+
+  - name: tsv_support
+    description: TSV建模与优化能力
+    detail_level: 简要
+    category: technical
+
+  - name: thermal_analysis
+    description: 热分析功能及精度
+    detail_level: 简要
+    category: technical
+
+  - name: signal_integrity
+    description: 信号完整性分析能力
+    detail_level: 简要
+    category: technical
+
+  - name: power_delivery
+    description: 电源传输网络分析
+    detail_level: 简要
+    category: technical
+
+  - name: physical_verification
+    description: 物理验证DRC/LVS支持
+    detail_level: 简要
+    category: technical
+
+  - name: die_stacking_config
+    description: 支持的堆叠配置(face-to-face/face-to-back等)
+    detail_level: 详细
+    category: technical
+
+  - name: bump_pitch_support
+    description: 支持的最小bump间距(μm)
+    detail_level: 详细
+    category: technical
+
+  - name: hybrid_bonding
+    description: 是否支持混合键合技术
+    detail_level: 详细
+    category: technical
+
+  - name: multi_physical_domain
+    description: 多物理场协同仿真能力
+    detail_level: 详细
+    category: technical
+
+  # 应用场景维度
+  - name: target_applications
+    description: 目标应用场景(HBM/Logic-on-Logic/RF等)
+    detail_level: 简要
+    category: application
+
+  - name: foundry_support
+    description: 支持的代工厂/工艺节点
+    detail_level: 详细
+    category: application
+
+  - name: chiplet_support
+    description: Chiplet互连标准支持(UCIe等)
+    detail_level: 详细
+    category: application
+
+  - name: cost_analysis
+    description: 制造成本分析功能
+    detail_level: 详细
+    category: application
+
+  # 生态系统维度
+  - name: pdk_availability
+    description: PDK可用性及覆盖范围
+    detail_level: 简要
+    category: ecosystem
+
+  - name: workflow_integration
+    description: 与主流设计流程集成度
+    detail_level: 简要
+    category: ecosystem
+
+  - name: cloud_support
+    description: 云端部署支持情况
+    detail_level: 简要
+    category: ecosystem
+
+  - name: user_base
+    description: 主要用户群体
+    detail_level: 详细
+    category: ecosystem
+
+  - name: market_position
+    description: 市场定位及竞争优势
+    detail_level: 详细
+    category: ecosystem
+
+uncertain:
+  - cost_analysis
+  - user_base
+  - market_position

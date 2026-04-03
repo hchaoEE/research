@@ -1,0 +1,47 @@
+topic: native 3DIC EDA
+items:
+  - name: Cadence Integrity 3D-IC
+    description: Cadence的统一3D-IC平台，支持从系统级规划到物理实现的全流程
+    category: Major EDA Vendor
+  - name: Synopsys 3DIC Compiler
+    description: Synopsys的3DIC完整解决方案，集成在Fusion Compiler中
+    category: Major EDA Vendor
+  - name: Siemens Calibre 3DSTACK
+    description: 物理验证和DRC解决方案，支持多芯片堆叠验证
+    category: Physical Verification
+  - name: Ansys RedHawk-SC Electrothermal
+    description: 热分析和电源完整性工具，专为3D-IC设计
+    category: Multi-physics Simulation
+  - name: Keysight PathWave ADS
+    description: 高频电磁仿真，用于3D互连信号完整性分析
+    category: Signal Integrity
+  - name: AMD Xilinx 3D-IC Tools
+    description: FPGA厂商的3D封装设计工具
+    category: Device Vendor Tools
+  - name: Intel EMIB Foveros Tools
+    description: Intel自有2.5D/3D封装设计工具链
+    category: Device Vendor Tools
+  - name: Samsung 3D-IC PDK
+    description: 三星3D封装工艺设计套件
+    category: Foundry PDK
+  - name: TSMC 3DFabric
+    description: TSMC的3D封装技术平台，含OIP EDA支持
+    category: Foundry PDK
+  - name: Micron HBM Ecosystem
+    description: HBM存储堆叠的EDA支持工具链
+    category: Memory Solutions
+  - name: ASE SPI 3D Design Kit
+    description: 日月光/SPI等OSAT提供的3D封装设计工具
+    category: OSAT Tools
+  - name: UCIe Consortium Tools
+    description: UCIe联盟推出的标准互连EDA支持
+    category: Standard Tools
+  - name: Zuken CR-8000
+    description: PCB/封装级3D设计工具，支持芯片-封装协同设计
+    category: Packaging Design
+
+execution:
+  batch_size: 4
+  items_per_agent: 2
+  output_dir: ./results
+  model: sonnet
